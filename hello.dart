@@ -1,3 +1,3 @@
 void main(){
-  pritn("Hello world");
+  print("Hello world");
 }
